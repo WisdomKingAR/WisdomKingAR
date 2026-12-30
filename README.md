@@ -46,6 +46,10 @@ More on the [portfolio](https://aaryan-raorane-portfolio.vercel.app/).
 
 Top three, HackOps 2.0 (November 2026). 2nd place, DevHub Code Quest (May 2026). Round 2 finalist, Cyber Cypher 5.0 (March 2026). [AWS Cloud Quest: Cloud Practitioner](https://www.credly.com/badges/87c27490-d08a-4b2b-9a7e-03afb9049f99) training badge. Certificates in Python (Kaggle), Java (HackerRank), Linux for Developers and Git (Coursera), and SQL (OneRoadmap). The full list is on [LinkedIn](https://linkedin.com/in/aaryanraorane).
 
+<a href="https://www.credly.com/badges/87c27490-d08a-4b2b-9a7e-03afb9049f99">
+  <img src="assets/aws-cloud-quest-badge.png" width="140" alt="AWS Cloud Quest: Cloud Practitioner training badge on Credly">
+</a>
+
 Sem 1 SGPA 9.74, Sem 2 SGPA 9.70, Sem 3 SGPA 9.27.
 
 ## Contribution activity
