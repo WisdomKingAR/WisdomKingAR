@@ -8,7 +8,7 @@ Second year B.Tech student in AI and Data Science at DJSCE, Mumbai, on the Honou
 
 I use AI assisted development as a main tool. It gets things shipped sooner, and it only works if I understand the code well enough to check it.
 
-I have entered several hackathons, most recently HackOps 2.0. I spent a summer on a housing society maintenance system as a web developer intern, then did a cybersecurity internship at EWB Edutech, and I am now an AI and ML mentee at DJS InfoMatrix. Cybersecurity is a serious second track: Kali Linux, log analysis, and a lot of reading.
+I have entered several hackathons, most recently HackOps 2.0. I spent a summer on a housing society maintenance system as a web developer intern, also did a cybersecurity internship at EWB Edutech, and I am now an AI and ML mentee at DJS InfoMatrix. Cybersecurity is a serious second track: Kali Linux, log analysis, and a lot of reading.
 
 ## Now
 
